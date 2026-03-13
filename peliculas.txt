@@ -1,0 +1,7 @@
+Titanic,James Cameron,1997
+Avatar,James Cameron,2009
+Parque Jurásico,Steven Spielberg,1993
+El Rey León,Roger Allers y Rob Minkoff,1994
+Star Wars: Una Nueva Esperanza,George Lucas,1977
+Harry Potter y la Piedra Filosofal,Chris Columbus,2001
+Spider-Man,Sam Raimi,2002
